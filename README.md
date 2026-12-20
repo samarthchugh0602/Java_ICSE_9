@@ -5,4 +5,6 @@
 ## Hope these help!
 
 
-This is all for BlueJ Compiler [![CLICK HERE](https://img.shields.io/badge/CLICK%20HERE-Browse%20Codes-2ea44f?style=for-the-badge)](./codes/)
+This is all for BlueJ Compiler
+
+[![CLICK HERE](https://img.shields.io/badge/CLICK%20HERE-Browse%20Codes-2ea44f?style=for-the-badge)](./codes/)
