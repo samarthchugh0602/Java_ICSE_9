@@ -1,0 +1,63 @@
+These are the codes for the term 2 project ICSE 
+Incase you need the question paper is - 
+
+Computer Application Project for Std9 (2nd Term)
+Total Marks : 100
+Date of submission : Saturday 2nd January
+Note : 1) All inputs using Scanner class
+       2) VDT Required for all programs
+—----------------------------------------------------------------------------------------------------
+1) WAP to input purchase amount. Calculate and print discount amount and payable amount as given below
+
+Purchase Amount   Discount %
+-------------------------  ---------------
+10000 and above         10%
+5000 and above     	8%
+2000 and above     	5%
+below 2000             	0
+
+2) WAP to input number of units consumed. Calculate and print electricity bill as given below
+upto 80 units rs 10 / unit
+next 100 units rs 12 / units
+above 180 units rs 15 /units
+
+Q3) WAP to display following Pattern
+a)
+1
+12
+123
+1234
+12345
+
+b)
+1
+22
+333
+4444
+55555
+
+4) WAP to input any integer number and print its table in the table format till 12 terms.
+eg number =5
+output
+5x1=5
+5x2=10
+....
+....
+5x12=60
+
+5) WAP to input any integer number. calculate and print its factorial.
+eg factorial of 3 = 1×2×3=6
+3! = 1×2×3=6
+
+6) WAP to input any integer number and print whether it is Prime or not.
+
+7) WAP to input any integer number and print whether it is Perfect number or not.
+eg 6=1+2+3 (sum of the factors excluding itself)
+
+8) WAP to input any 2 integer numbers. Calculate and print their HCF and LCM.
+
+9) WAP to input any integer number and print whether it is Armstrong number or not.
+eg 153=1³+5³+3³ (sum of the digits cube)
+
+10) WAP to input any integer number and print whether it is Palindrome number or not.
+eg 11, 555, 121 etc.
